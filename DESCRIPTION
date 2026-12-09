@@ -30,7 +30,7 @@ URL:
     https://netlogor.predictiveecology.org,
     https://github.com/PredictiveEcology/NetLogoR/,
     https://groups.google.com/g/netlogor
-Version: 1.0.6.9000
+Version: 1.0.6.9001
 Date: 2026-08-10
 Authors@R: c(
     person("Sarah", "Bauduin", , "sarahbauduin@hotmail.fr", role = "aut",
